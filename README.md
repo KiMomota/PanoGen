@@ -1,8 +1,7 @@
 <div align="center">
 
-# PanoGen
+# PanoGen：Generative Panoramic Image Stitching
 
-### Generative Panoramic Image Stitching
 
 **Unofficial Implementation**
 
