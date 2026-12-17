@@ -1,0 +1,13 @@
+torch>=2.3
+torchvision>=0.18
+diffusers>=0.35,<0.36
+transformers>=4.57,<4.58
+accelerate>=1.10,<2
+peft>=0.18,<0.20
+huggingface-hub>=0.34
+safetensors>=0.5
+numpy
+Pillow
+opencv-python>=4.8
+kornia>=0.8,<0.9
+tqdm
