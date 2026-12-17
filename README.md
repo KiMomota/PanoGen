@@ -20,7 +20,7 @@
 
 </div>
 
-> Unofficial PyTorch implementation of *"Generative Panoramic Image Stitching"* (Tuli, Kamali, and Lindell, CVPRW 2026), replacing the AutoStitch frontend with **Pano360** (VGGT-Omega camera estimation and equirectangular projection).
+> Unofficial PyTorch implementation of *"Generative Panoramic Image Stitching"* (Tuli, Kamali, and Lindell, CVPRW 2026).
 
 ---
 
