@@ -20,7 +20,7 @@
 
 </div>
 
-> Unofficial PyTorch implementation of *"Generative Panoramic Image Stitching"* (Tuli, Kamali, and Lindell, CVPRW 2026).
+> Unofficial PyTorch implementation of *"Generative Panoramic Image Stitching"* (CVPRW 2026).
 
 ---
 
